@@ -2,7 +2,7 @@
 
 [English version](LICENSE.md)
 
-**Copyright © 2026 gamerplay20p5-dotcom (o "Titular"). Todos os direitos reservados.**
+**Copyright © 2026 Erick Felipe de Souza Santana (o "Titular"). Todos os direitos reservados.**
 
 Este software, incluindo código-fonte, versões compiladas, esquema de banco de dados, regras, listas de verificação, interface, relatórios e documentação (o "Software"), é proprietário. **Não** é software livre nem de uso gratuito.
 

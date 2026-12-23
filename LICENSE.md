@@ -2,7 +2,7 @@
 
 [Versão em português](LICENCA.pt-BR.md)
 
-**Copyright © 2026 gamerplay20p5-dotcom (the "Owner"). All rights reserved.**
+**Copyright © 2026 Erick Felipe de Souza Santana (the "Owner"). All rights reserved.**
 
 This software, including its source code, compiled versions, database schema, rules, checklists, user interface, reports and documentation (the "Software"), is proprietary. It is **not** open source and is not free for use.
 
