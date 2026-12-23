@@ -1,5 +1,12 @@
 # InfraCheck
 
+> **Proprietary software — all rights reserved.** Use requires a license bought from the owner: erickfelipedesouzasantana@gmail.com
+> **Software proprietário — todos os direitos reservados.** O uso exige licença comprada do próprio dono.
+>
+> [License](LICENSE.md) · [Licença (PT-BR)](LICENCA.pt-BR.md) · [Commercial / Comercial](COMMERCIAL.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+>
+> The instructions below are for licensed users. / As instruções abaixo valem para quem tem licença.
+
 Confronta o que um equipamento de saúde **exige** para ser instalado com o que a sala de destino **oferece**, antes de a instituição comprometer recursos na compra. Esta primeira versão cobre **autoclaves** e **analisadores de laboratório**.
 
 O InfraCheck é uma ferramenta de apoio à decisão. Não emite laudo, não certifica, não autoriza funcionamento nem decide compra. Requisitos críticos e adequações precisam ser validados por profissionais habilitados, pelo fabricante e pelas autoridades competentes. As listas de itens verificados e as regras **ainda não foram validadas por especialistas em engenharia clínica**.
