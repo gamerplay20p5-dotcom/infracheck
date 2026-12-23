@@ -1,0 +1,1737 @@
+{
+  "projeto": "InfraCheck Hospitalar",
+  "data_pesquisa": "2026-12-23",
+  "total": 173,
+  "referencias": [
+    {
+      "id": "IC-001",
+      "categoria": "01 — Evidência de problema e fluxos hospitalares",
+      "tipo": "Auditoria / procedimento institucional",
+      "prioridade": "P0",
+      "titulo": "Ebserh — Caderno de Processos e Práticas de Engenharia Clínica",
+      "url": "https://www.gov.br/ebserh-/pt-br/hospitais-universitarios/regiao-nordeste/hupaa-ufal/acesso-a-informacao/procedimento-operacional-padrao/setor-de-suprimentos/manuais-fluxos/caderno_de_processos_e_praticas_de_engenharia_clinica_1__edicao.pdf#page=65",
+      "uso": "Processo 2; verificar causas de equipamentos encaixotados, indicador de tempo de instalação e autorização da engenharia clínica.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-002",
+      "categoria": "01 — Evidência de problema e fluxos hospitalares",
+      "tipo": "Auditoria / procedimento institucional",
+      "prioridade": "P0",
+      "titulo": "TCU — Acórdão 693/2014, avaliação de hospitais",
+      "url": "https://pesquisa.apps.tcu.gov.br/documento/acordao-completo/%2A/NUMACORDAO%3A693%20ANOACORDAO%3A2014%20COLEGIADO%3A%27Plen%C3%A1rio%27%20/DTRELEVANCIA%20desc%2C%20NUMACORDAOINT%20desc/0",
+      "uso": "Evidência histórica de barreiras operacionais: pessoal, insumos e infraestrutura.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-003",
+      "categoria": "01 — Evidência de problema e fluxos hospitalares",
+      "tipo": "Auditoria / procedimento institucional",
+      "prioridade": "P0",
+      "titulo": "TCU — Acórdão 1406/2014, auditoria hospitalar",
+      "url": "https://pesquisa.apps.tcu.gov.br/documento/acordao-completo/1406%25202014/ANOACORDAO%253A%25222014%2522/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/12",
+      "uso": "Evidência histórica sobre 27 hospitais com equipamentos não instalados/subutilizados.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-004",
+      "categoria": "01 — Evidência de problema e fluxos hospitalares",
+      "tipo": "Auditoria / procedimento institucional",
+      "prioridade": "P0",
+      "titulo": "TCU avalia aquisição de equipamentos por hospitais federais no Rio de Janeiro – Notícias | Portal TCU",
+      "url": "https://portal.tcu.gov.br/imprensa/noticias/tcu-avalia-aquisicao-de-equipamentos-por-hospitais-federais-no-rio-de-janeiro",
+      "uso": "Usar para entender falhas de planejamento, causas de equipamentos ociosos, papéis, controles e etapas do fluxo real.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-005",
+      "categoria": "01 — Evidência de problema e fluxos hospitalares",
+      "tipo": "Auditoria / procedimento institucional",
+      "prioridade": "P0",
+      "titulo": "TCU — Planejamento da entrega de equipamento e de obras",
+      "url": "https://pesquisa.apps.tcu.gov.br/documento/acordao-completo/marcas%2520E%2520aquisi%25C3%25A7%25C3%25A3o%2520cartuchos/%2520/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/16",
+      "uso": "Usar para entender falhas de planejamento, causas de equipamentos ociosos, papéis, controles e etapas do fluxo real.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-006",
+      "categoria": "01 — Evidência de problema e fluxos hospitalares",
+      "tipo": "Auditoria / procedimento institucional",
+      "prioridade": "P0",
+      "titulo": "TCDF — Auditoria de gestão de equipamentos",
+      "url": "https://www2.tc.df.gov.br/wp-content/uploads/2017/08/GestaoDeEquipamentos.pdf#page=33",
+      "uso": "Usar para entender falhas de planejamento, causas de equipamentos ociosos, papéis, controles e etapas do fluxo real.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-007",
+      "categoria": "01 — Evidência de problema e fluxos hospitalares",
+      "tipo": "Auditoria / procedimento institucional",
+      "prioridade": "P0",
+      "titulo": "Ebserh — Norma Operacional de Gestão de Equipamentos Médico-Hospitalares",
+      "url": "https://www.gov.br/hubrasil/pt-br/acesso-a-informacao/institucional/legislacao-e-normas/legislacao-e-normas-de-engenharia-clinica/norma-operacional-de-gestao-de-equipamentos-medico-hospitalares-ebserh.pdf/view",
+      "uso": "Formalizar responsabilidades, etapas de aquisição, recebimento e gestão.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-008",
+      "categoria": "01 — Evidência de problema e fluxos hospitalares",
+      "tipo": "Auditoria / procedimento institucional",
+      "prioridade": "P0",
+      "titulo": "Ebserh — Índice de normas de engenharia clínica",
+      "url": "https://www.gov.br/hubrasil/pt-br/acesso-a-informacao/institucional/legislacao-e-normas/legislacao-e-normas-de-engenharia-clinica",
+      "uso": "Usar para entender falhas de planejamento, causas de equipamentos ociosos, papéis, controles e etapas do fluxo real.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-009",
+      "categoria": "01 — Evidência de problema e fluxos hospitalares",
+      "tipo": "Auditoria / procedimento institucional",
+      "prioridade": "P0",
+      "titulo": "HUPAA/UFAL — Fluxo de requisição e análise de aquisição de EMH",
+      "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-nordeste/hupaa-ufal/acesso-a-informacao/procedimento-operacional-padrao/setor-de-suprimentos/manuais-fluxos/passo_a_passo_para_requisicao_de_emh_revisado.pdf/view",
+      "uso": "Usar para entender falhas de planejamento, causas de equipamentos ociosos, papéis, controles e etapas do fluxo real.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-010",
+      "categoria": "01 — Evidência de problema e fluxos hospitalares",
+      "tipo": "Auditoria / procedimento institucional",
+      "prioridade": "P0",
+      "titulo": "Engenharia Clínica explica fluxo de aquisição de equipamentos e ressalta importância do cumprimento de prazos — HU Brasil",
+      "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-nordeste/hupaa-ufal/comunicacao/noticias/engenharia-clinica-explica-fluxo-de-aquisicao-de-equipamentos-e-ressalta-importancia-do-cumprimento-de-prazos",
+      "uso": "Usar para entender falhas de planejamento, causas de equipamentos ociosos, papéis, controles e etapas do fluxo real.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-011",
+      "categoria": "01 — Evidência de problema e fluxos hospitalares",
+      "tipo": "Auditoria / procedimento institucional",
+      "prioridade": "P0",
+      "titulo": "HUAB/UFRN — Plano de Gerenciamento de Equipamentos para Saúde",
+      "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-nordeste/huab-ufrn/documentos-institucionais/arquivos-documentos-institucionais-geral/pl-stec-001-plano-de-gerenciamento-de-equipamentos-para-saude.pdf#page=17",
+      "uso": "Referência regional para mapear plano de aquisição, justificativa e avaliação; não significa parceria confirmada.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-012",
+      "categoria": "01 — Evidência de problema e fluxos hospitalares",
+      "tipo": "Auditoria / procedimento institucional",
+      "prioridade": "P0",
+      "titulo": "Setor de Engenharia Clínica — HU Brasil",
+      "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/governanca/estrutura-administrativa/gerencia-administrativa-gad/divisao-de-logistica-e-infraestrutura-hospitalar/setor-de-engenharia-clinica",
+      "uso": "Usar para entender falhas de planejamento, causas de equipamentos ociosos, papéis, controles e etapas do fluxo real.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-013",
+      "categoria": "01 — Evidência de problema e fluxos hospitalares",
+      "tipo": "Auditoria / procedimento institucional",
+      "prioridade": "P0",
+      "titulo": "Pesquisa Integrada | Tribunal de Contas da União",
+      "url": "https://pesquisa.apps.tcu.gov.br/documento/acordao-completo/1482/%2520/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/6",
+      "uso": "Usar para entender falhas de planejamento, causas de equipamentos ociosos, papéis, controles e etapas do fluxo real.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-014",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — RDC 509/2021: gerenciamento de tecnologias em saúde",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000509&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2021",
+      "uso": "Artigos 1, 4–7, 15–18: planejamento, critérios, responsáveis, rastreabilidade e documentação.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-015",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — RDC 50/2002: projetos físicos de EAS",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/res0050_21_02_2002.html",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-016",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — RDC 51/2011: análise e aprovação de projetos físicos",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2011/rdc0051_06_10_2011.html",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-017",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — RDC 63/2011: boas práticas de funcionamento",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2011/rdc0063_25_11_2011.html",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-018",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — RDC 751/2022: classificação, notificação, registro e rotulagem de dispositivos médicos",
+      "url": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&cod_menu=1696&cod_modulo=134&num_ato=00000751&seq_ato=000&sgl_orgao=RDC%2FDC%2FANVISA%2FMS&sgl_tipo=RDC&vlr_ano=2022",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-019",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — RDC 549/2021: certificação de equipamentos sob vigilância sanitária",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000549&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2021",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-020",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Inmetro — Portaria 384/2020: avaliação da conformidade",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&codTipo=&cod_menu=8453&cod_modulo=135&desItem=&desItemFim=&link=S&numeroAto=00000384&orgao=INMETRO%2FME&seqAto=000&tipo=POR&valorAno=2020",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-021",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — RDC 657/2022: software como dispositivo médico",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1696&cod_modulo=134&numeroAto=00000657&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2022",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-022",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — Perguntas e respostas sobre SaMD",
+      "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/produtos-para-a-saude/manuais/software-como-dispositivo-medico-perguntas-e-respostas/%40%40download/file#page=29",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-023",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "MTE — NR-32: segurança e saúde em serviços de saúde",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/norma-regulamentadora-no-32-nr-32",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-024",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — RDC 611/2022: serviços de radiologia",
+      "url": "https://anvisalegis-empresa.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000611&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2022",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-025",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — IN 97/2021: ressonância magnética",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&codTipo=&cod_menu=9434&cod_modulo=310&desItem=&desItemFim=&numeroAto=00000097&orgao=DC%2FANVISA%2FMS&pesquisa=true&seqAto=000&tipo=INM&valorAno=2021",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-026",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — IN 93/2021: tomografia computadorizada",
+      "url": "https://anvisalegis-empresa.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000093&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2021",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-027",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "CNEN — notícia sobre revisão da NN 3.01: radioproteção",
+      "url": "https://www.gov.br/cnen/pt-br/assunto/ultimas-noticias/publicada-no-dou-a-versao-revisada-da-norma-cnen-nn-3.01",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-028",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — RDC 15/2012: processamento de produtos para saúde",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9434&cod_modulo=310&numeroAto=00000015&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2012",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-029",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — RDC 11/2014: serviços de diálise",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8542&cod_modulo=310&link=S&numeroAto=00000011&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2014",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-030",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Lei 14.133/2021: licitações e contratos",
+      "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-031",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Lei 13.709/2018: LGPD",
+      "url": "https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm?trk=article-ssr-frontend-pulse_little-text-block",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-032",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — legislação de segurança do paciente",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/seguranca-do-paciente/legislacao",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-033",
+      "categoria": "02 — Regulação brasileira e governança",
+      "tipo": "Norma / fonte oficial",
+      "prioridade": "P0",
+      "titulo": "Inmetro — orientação de certificação",
+      "url": "https://www.gov.br/inmetro/pt-br/acesso-a-informacao/perguntas-frequentes/avaliacao-da-conformidade/equipamentos-sob-regime-de-vigilancia-sanitaria/como-certifico-um-produtos-sob-vigilancia-sanitaria",
+      "uso": "Mapear aplicabilidade e versão; revisão por especialista e aquisição de normas licenciadas quando necessária.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-034",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "Anvisa — Manual de Tecnovigilância (capítulo de aquisição, p. 735 em diante)",
+      "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/MANUALTECNOVIGILANCIA2021v43.pdf#page=735",
+      "uso": "Fonte central: planejamento de infraestrutura e pessoas, TR, condições de fornecimento e inspeção pré-instalação. Consulte também p. 736–739.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-035",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "Conitec — Diretrizes metodológicas de avaliação de equipamentos médico-assistenciais",
+      "url": "https://www.gov.br/conitec/pt-br/midias/artigos_publicacoes/diretrizes/diretrizes_metodologicas_elaboracao_estudos.pdf",
+      "uso": "Avaliação multidimensional, custos e adequação ao serviço.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-036",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "SOMASUS — portal de planejamento de investimentos",
+      "url": "https://somasus.saude.gov.br/",
+      "uso": "Mapear estabelecimento, divisão, setor, ambiente e equipamento; produto público relacionado.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-037",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "SOMASUS — plano de investimento",
+      "url": "https://somasus.saude.gov.br/plano-de-investimento.html",
+      "uso": "Comparar fluxo de planejamento com o diferencial do produto.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-038",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "SOMASUS — Programação arquitetônica, volume 1",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/programacao_arquitetonica_somasus_v1.pdf#page=8",
+      "uso": "Construir taxonomia e modelos de dados; separar referência de planejamento, cadastro e dados observados.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-039",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "Ministério da Saúde — Glossário temático SOMASUS",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/glossario_tematico_sistema_apoio_elaboracao.pdf#page=11",
+      "uso": "Construir taxonomia e modelos de dados; separar referência de planejamento, cadastro e dados observados.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-040",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "FNS — SIGEM: especificações e configurações RENEM",
+      "url": "https://portalfns.saude.gov.br/sigem/",
+      "uso": "Catálogo técnico de referência e limites do parecer técnico-econômico.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-041",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "FNS — Pesquisa de itens RENEM",
+      "url": "https://portalfns.saude.gov.br/pesquisa-de-itens-renem/",
+      "uso": "Construir taxonomia e modelos de dados; separar referência de planejamento, cadastro e dados observados.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-042",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "FNS — Texto RENEM/SIGEM",
+      "url": "https://fns2.saude.gov.br/Documentos/Texto_RENEM_SIGEM.pdf#page=1",
+      "uso": "Construir taxonomia e modelos de dados; separar referência de planejamento, cadastro e dados observados.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-043",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "Ministério da Saúde — Projetos arquitetônicos Novo PAC",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/novo-pac-saude/projetos-arquitetonicos",
+      "uso": "Construir taxonomia e modelos de dados; separar referência de planejamento, cadastro e dados observados.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-044",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "REBRATS — Diretrizes para parecer técnico-científico",
+      "url": "https://rebrats.saude.gov.br/images/HAOC_Diretrizes_metodologicas_elaboracao_parecer_tecnico_sem_ISBN.pdf#page=32",
+      "uso": "Construir taxonomia e modelos de dados; separar referência de planejamento, cadastro e dados observados.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-045",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "REBRATS — rede de avaliação de tecnologias em saúde",
+      "url": "https://rebrats.saude.gov.br/quem-somos",
+      "uso": "Construir taxonomia e modelos de dados; separar referência de planejamento, cadastro e dados observados.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-046",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "FNS — Sistemas",
+      "url": "https://portalfns.saude.gov.br/sistemas/",
+      "uso": "Construir taxonomia e modelos de dados; separar referência de planejamento, cadastro e dados observados.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-047",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "InvestSUS",
+      "url": "https://investsus.saude.gov.br/",
+      "uso": "Construir taxonomia e modelos de dados; separar referência de planejamento, cadastro e dados observados.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-048",
+      "categoria": "03 — Manuais nacionais, avaliação e bases de equipamentos",
+      "tipo": "Guia / base pública",
+      "prioridade": "P0",
+      "titulo": "FNS — SISMOB",
+      "url": "https://portalfns.saude.gov.br/sistemas/sismob/",
+      "uso": "Construir taxonomia e modelos de dados; separar referência de planejamento, cadastro e dados observados.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-049",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OMS — Procurement process resource guide",
+      "url": "https://www.who.int/publications/i/item/9789241501378",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-050",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OMS — Needs assessment for medical devices",
+      "url": "https://iris.who.int/bitstream/handle/10665/44562/9789241501385-eng.pdf?sequence=1#page=19",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-051",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OMS — Introduction to medical equipment inventory management",
+      "url": "https://www.who.int/publications-detail-redirect/9789241501392",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-052",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OMS — Medical equipment maintenance programme overview",
+      "url": "https://www.who.int/publications-detail-redirect/9789241501538",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-053",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OMS — Computerized maintenance management system",
+      "url": "https://www.who.int/publications/i/item/9789241501415",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-054",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OMS — Inventory and maintenance management information system for medical devices",
+      "url": "https://www.who.int/publications/i/item/9789240111257",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-055",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OMS — Health technology assessment of medical devices, 2ª ed.",
+      "url": "https://www.who.int/publications/i/item/9789240110878",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-056",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OMS — Medical device donations, 2ª ed.",
+      "url": "https://www.who.int/publications/i/item/9789240093621",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-057",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OMS — Service Availability and Readiness Assessment (SARA)",
+      "url": "https://www.who.int/data/data-collection-tools/service-availability-and-readiness-assessment-%28sara%29?ua=1",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-058",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OMS — Harmonized Health Facility Assessment (HHFA)",
+      "url": "https://www.who.int/data/data-collection-tools/harmonized-health-facility-assessment/introduction",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-059",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OMS — Technical specifications of medical devices",
+      "url": "https://www.who.int/teams/health-product-policy-and-standards/assistive-and-medical-technology/medical-devices/management-use/tech-specs",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-060",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OMS — User guide for technical specification",
+      "url": "https://www.who.int/publications/m/item/user-guide-who-technical-specification-for-medical-devices",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-061",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OMS/UNICEF — Technical specifications and guidance for oxygen therapy devices",
+      "url": "https://www.who.int/publications/i/item/9789241516914",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-062",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "UNICEF — Requirements for medical devices, IVD and PPE",
+      "url": "https://www.unicef.org/supply/requirements-medical-devices-ivd-and-ppe",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-063",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "UNICEF — Medical devices tender calendar",
+      "url": "https://www.unicef.org/supply/documents/medical-devices-tender-calendar",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-064",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "OPAS — Procurement of mechanical ventilators",
+      "url": "https://www.paho.org/en/doing-business-paho/covid-19-procurement-mechanical-ventilators",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-065",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "MHRA — Managing medical devices",
+      "url": "https://www.gov.uk/government/publications/managing-medical-devices",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-066",
+      "categoria": "04 — OMS e referências internacionais de gestão",
+      "tipo": "Guia internacional",
+      "prioridade": "P0",
+      "titulo": "NHS — Managing medical equipment in virtual wards",
+      "url": "https://www.england.nhs.uk/long-read/guidance-on-managing-medical-equipment-within-virtual-wards-including-hospital-at-home/",
+      "uso": "Usar como benchmark e metodologia, não como obrigação jurídica brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-067",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "NHS — Health Building Notes (índice)",
+      "url": "https://www.england.nhs.uk/estates/health-building-notes/",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-068",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "NHS — Health Technical Memoranda (índice)",
+      "url": "https://www.england.nhs.uk/estates/health%20technical-memoranda/",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-069",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "NHS — HBN 00-01: general design guidance",
+      "url": "https://www.england.nhs.uk/publication/designing-health-and-community-care-buildings-hbn-00-01/",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-070",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "NHS — HTM 00: healthcare engineering",
+      "url": "https://www.england.nhs.uk/publication/building-engineering-in-the-health-sector-htm-00/",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-071",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "NHS — HTM 06-01: eletricidade",
+      "url": "https://www.england.nhs.uk/publication/electrical-services-supply-and-distribution-htm-06-01/",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-072",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "NHS — HTM 03-01: ventilação",
+      "url": "https://www.england.nhs.uk/publication/specialised-ventilation-for-healthcare-buildings/",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-073",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "NHS — HTM 02-01: gases medicinais",
+      "url": "https://www.england.nhs.uk/rightcare/wp-content/uploads/2021/05/HTM_02-01_Part_A.pdf#page=2",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-074",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "NHS — HTM 04-01: água",
+      "url": "https://www.england.nhs.uk/publication/safe-water-in-healthcare-premises-htm-04-01/",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-075",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "NHS — HTM 01-01: descontaminação",
+      "url": "https://www.england.nhs.uk/publication/decontamination-of-surgical-instruments-htm-01-01/",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-076",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "NHS — HBN 6: diagnóstico por imagem",
+      "url": "https://www.england.nhs.uk/publication/designing-facilities-for-diagnostic-imaging-hbn-6/",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-077",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "US VA — Space & Facility Planning",
+      "url": "https://www.cfm.va.gov/til/planning.asp",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-078",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "US VA — Imaging Services Design Guide",
+      "url": "https://www.cfm.va.gov/til/dGuide/dgImaging-2023-08.pdf#page=49",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-079",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "iHFG — Equipment Planning Guidelines",
+      "url": "https://iheem.healthfacilityguidelines.com/GuidelineIndex/Index/Equipment-Planning-Guidelines",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-080",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "iHFG — Room Data Sheets e Room Layout Sheets",
+      "url": "https://healthfacilityguidelines.com/StandardComponents",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-081",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "IAEA — SSG-46: proteção e segurança em usos médicos de radiação",
+      "url": "https://nucleus.iaea.org/sites/nss-oui/Published%20Chunks/m_60b8e698-4f59-4c24-809a-dfb819ac5050/c_a6b120c5-de21-4a44-8bb5-57d22010eebd__9_0.Html",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-082",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "IAEA — Human Health Series 42",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1983_web.pdf#page=27",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-083",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "IEC 60601-1 — segurança básica e desempenho essencial",
+      "url": "https://webstore.iec.ch/en/publication/67497",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-084",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "IEC 60601-1-2 — compatibilidade eletromagnética",
+      "url": "https://webstore.iec.ch/en/publication/2590",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-085",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "IEC 62353 — ensaios recorrentes e pós-reparo",
+      "url": "https://webstore.iec.ch/en/publication/6913",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-086",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "IEC 80001-1 — riscos de redes de TI com dispositivos médicos",
+      "url": "https://webstore.iec.ch/en/publication/34263",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-087",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "ISO 7396-1 — tubulações de gases medicinais",
+      "url": "https://www.iso.org/standard/60061.html",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-088",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "ISO — contexto da ISO 14971 sobre gestão de risco",
+      "url": "https://www.iso.org/news/ref2465.html",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-089",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "ABNT — catálogo oficial (buscar normas aplicáveis)",
+      "url": "https://www.abntcatalogo.com.br/default.aspx?P=Q7E29T1DB5A3",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-090",
+      "categoria": "05 — Infraestrutura e planejamento físico",
+      "tipo": "Guia técnico internacional / catálogo normativo",
+      "prioridade": "P1",
+      "titulo": "ABRAVA — notícia sobre emenda à NBR 7256",
+      "url": "https://abrava.com.br/abnt-nbr-7256-cb-055-informa-a-publicacao-da-emenda-1-tratamento-de-ar-em-estabelecimentos-assistenciais-de-saude-eas/",
+      "uso": "Mapear dimensões, energia, gases, HVAC, água, drenagem, segurança e logística. Não usar limites estrangeiros como regra brasileira.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-091",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P0",
+      "titulo": "GE HealthCare — Site Planning",
+      "url": "https://www.gehealthcare.com/en-us/support/site-planning",
+      "uso": "Portal oficial de manuais de pré-instalação e desenhos; buscar por modalidade/modelo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-092",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "GE HealthCare — MR Implementation Guide",
+      "url": "https://www.gehealthcare.com/-/media/documents/us-global/support/site-planning/site-readiness/gehc-sp_mr_implementation_guide.pdf?la=en-us&srsltid=AfmBOopB1QzgTSSKNVmKvqPQZYmQPAh4PTcncW4yDQeI57VBBbDrmGSb#page=5",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-093",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "GE HealthCare — Site readiness checklists",
+      "url": "https://www.gehealthcare.com/-/media/5d1577c815ed413c8a65923c8b3cafbd.pdf?la=en-us&srsltid=AfmBOooPBfJvm3Ijqb14hkHVhYzaTsmXHr-H8dds9MLwc80r0UbKetrN#page=2",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-094",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "Siemens Healthineers — Implementation & Site Planning",
+      "url": "https://www.siemens-healthineers.com/en-us/equipment-services/implementation-and-site-planning",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-095",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "Siemens — Welcome Kit Imaging & Therapy",
+      "url": "https://www.siemens-healthineers.com/support-documentation/welcome-kit-imaging",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-096",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "Siemens — documento de planejamento (ID 600571)",
+      "url": "https://doclib.siemens-healthineers.com/rest/v1/view?document-id=600571#page=17",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-097",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "Philips — 3D Asset Library: layouts de imagem",
+      "url": "https://www.usa.philips.com/healthcare/support/3d-asset-library",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-098",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "Consolidated Sterilizer Systems — instalação",
+      "url": "https://consteril.com/support-and-services/installation-information/",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-099",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "Consolidated — Autoclave Installation & Utility Overview",
+      "url": "https://consteril.com/wp-content/uploads/2026/06/Utilities-Checklist.pdf#page=1",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-100",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "Getinge — aspectos de instalação de esterilizadores",
+      "url": "https://www.getinge.com/us/campaigns/behindthestainlesssteeldoor/part-4/",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-101",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "STERIS — AMSCO 400",
+      "url": "https://www.steris.com/healthcare/products/steam-sterilizers/amsco-400-series-small-steam-sterilizer",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-102",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "Midmark — M11 Steam Sterilizer",
+      "url": "https://www.midmark.com/medical/products/instrument-processing/detail/med-midmark-m11-steam-sterilizer",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-103",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "STERIS — termos de venda e preparação do local",
+      "url": "https://www.steris.com/about/terms_sale",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-104",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "Fresenius — AquaBplus Installation & Setup",
+      "url": "https://freseniusmedicalcare.com/en-us/products/in-center-hemodialysis-equipment/aquabplus/aquabplus-installation/",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-105",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "Fresenius — AquaA IFU: instalação",
+      "url": "https://freseniusmedicalcare.com/content/dam/fmcna/live/products/in-center-hemodialysis/aquaa/documents/AquaA_IFU_06B-2021_SW_04_40_EN-US_F40019672_primary_content%202.pdf#page=145",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-106",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "BC Renal — Home Dialysis Installation Guide",
+      "url": "https://www.bcrenal.ca/resource-gallery/Documents/Home%20Dialysis%20Program%20Installation%20Guide.pdf#page=1",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-107",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "UK Kidney — guideline de tratamento de água para diálise",
+      "url": "https://www.ukkidney.org/sites/renal.org/files/RAandARTGuidelineVersion%2012_0.pdf#page=22",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-108",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "Roche — cobas Liat quick start portal",
+      "url": "https://diagnostics.roche.com/us/en/product-sub-pages/c0/cobas-liat-self-service.html",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-109",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "Roche — cobas 6000",
+      "url": "https://diagnostics.roche.com/us/en/products/systems/cobas-6000-analyzer-series-sys-65.html",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-110",
+      "categoria": "06 — Manuais de fabricantes e catálogos de modelos",
+      "tipo": "Fabricante / documentação técnica",
+      "prioridade": "P1",
+      "titulo": "Waters — RADIAN ASAP, site preparation guide",
+      "url": "https://help.waters.com/content/dam/waters/en/support/sitepreparationguides/2024/715006660/715006660v05.pdf#page=19",
+      "uso": "Extrair parâmetros por modelo, variante, país e revisão; confirmar com fornecedor e responsáveis habilitados. Nenhuma fonte de marketing substitui manual.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-111",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "DATASUS — CNES equipamentos cadastrados",
+      "url": "https://dadosabertos.saude.gov.br/dataset/cnes_equipamentos_cadastrados",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-112",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "DATASUS — CNES estabelecimentos",
+      "url": "https://dadosabertos.saude.gov.br/dataset/cnes-cadastro-nacional-de-estabelecimentos-de-saude",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-113",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "DATASUS — consulta CNES",
+      "url": "https://estabelecimentos.datasus.gov.br/",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-114",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — rótulos e instruções de uso",
+      "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/produtos-para-saude/rotulos-e-instrucoes-de-uso",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-115",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — sistema de consultas",
+      "url": "https://www.gov.br/anvisa/pt-br/sistemas/sistema-de-consultas",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-116",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — dicionário de dados de produtos para saúde",
+      "url": "https://dados.anvisa.gov.br/dados/Documenta%C3%A7%C3%A3o_e_Dicion%C3%A1rio_de_Dados_Produto_para_Sa%C3%BAde_V1.0.pdf#page=3",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-117",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — base de produtos para saúde",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2020/banco-de-dados-traz-informacoes-de-produtos-para-saude",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-118",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — diretório de dados de produtos",
+      "url": "https://dados.anvisa.gov.br/dados/CONSULTAS/PRODUTOS/",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-119",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "Anvisa — tecnovigilância",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/tecnovigilancia",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-120",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "PNCP — API de consulta",
+      "url": "https://pncp.gov.br/manual-consulta/pt-br/latest/singlehtml/",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-121",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "PNCP — dados abertos",
+      "url": "https://www.gov.br/pncp/pt-br/acesso-a-informacao/copy_of_dados-abertos",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-122",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "Compras.gov.br — dados abertos",
+      "url": "https://www.gov.br/compras/pt-br/cidadao/portal-de-dados-abertos/portal-de-dados-abertos/",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-123",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "Compras.gov.br — documentação API",
+      "url": "https://portaldadosabertos-dev.gestao.gov.br/documentacao.html",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-124",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "Ministério da Saúde — Banco de Preços em Saúde",
+      "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/banco-de-precos",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-125",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "FDA — AccessGUDID",
+      "url": "https://www.fda.gov/medical-devices/global-unique-device-identification-database-gudid/accessgudid-public",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-126",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "NLM — download GUDID",
+      "url": "https://accessgudid.nlm.nih.gov/download",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-127",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "openFDA — API UDI",
+      "url": "https://open.fda.gov/apis/device/udi/",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-128",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "EUDAMED — portal público",
+      "url": "https://webgate.ec.europa.eu/eudamed/landing-page",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-129",
+      "categoria": "07 — Dados abertos e identificadores",
+      "tipo": "Base / API oficial",
+      "prioridade": "P0",
+      "titulo": "Comissão Europeia — visão geral EUDAMED",
+      "url": "https://health.ec.europa.eu/medical-devices-eudamed/overview_en",
+      "uso": "Validar licença, granularidade, atualização, campos, disponibilidade e qualidade antes da ingestão. Não inferir compatibilidade pelo cadastro.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-130",
+      "categoria": "08 — Compras públicas e evidências contratuais",
+      "tipo": "Edital / contrato / guia oficial",
+      "prioridade": "P1",
+      "titulo": "TCU — Estudo Técnico Preliminar",
+      "url": "https://licitacoesecontratos.tcu.gov.br/4-1-estudo-tecnico-preliminar-etp/",
+      "uso": "Extrair obrigações de pré-instalação, responsabilidades, entrega, aceitação, garantia e treinamento; não assumir que edital comprova execução.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-131",
+      "categoria": "08 — Compras públicas e evidências contratuais",
+      "tipo": "Edital / contrato / guia oficial",
+      "prioridade": "P1",
+      "titulo": "PNCP — Contrato 00056/2026",
+      "url": "https://pncp.gov.br/app/contratos/00394544000185/2026/1416",
+      "uso": "Extrair obrigações de pré-instalação, responsabilidades, entrega, aceitação, garantia e treinamento; não assumir que edital comprova execução.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-132",
+      "categoria": "08 — Compras públicas e evidências contratuais",
+      "tipo": "Edital / contrato / guia oficial",
+      "prioridade": "P1",
+      "titulo": "Santo Antônio de Pádua — edital para tomógrafo 009/2024",
+      "url": "https://santoantoniodepadua.rj.gov.br/licitacao/abrir/1247/edital/edital_009.2024_-_90009.2024.pdf#page=3",
+      "uso": "Extrair obrigações de pré-instalação, responsabilidades, entrega, aceitação, garantia e treinamento; não assumir que edital comprova execução.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-133",
+      "categoria": "08 — Compras públicas e evidências contratuais",
+      "tipo": "Edital / contrato / guia oficial",
+      "prioridade": "P1",
+      "titulo": "Luziânia — edital 001/2023 de tomógrafo",
+      "url": "https://www.luziania.go.gov.br/wp-content/uploads/2023/03/PE-001.23-Edital-Alterado-Tomografo.pdf#page=22",
+      "uso": "Extrair obrigações de pré-instalação, responsabilidades, entrega, aceitação, garantia e treinamento; não assumir que edital comprova execução.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-134",
+      "categoria": "08 — Compras públicas e evidências contratuais",
+      "tipo": "Edital / contrato / guia oficial",
+      "prioridade": "P1",
+      "titulo": "Fundação Adib Jatene — TR de tomografia",
+      "url": "https://www.fundacaoadibjatene.com.br/wp-content/uploads/2024/07/ANEXO-1.-TERMO-DE-REFERENCIA-TOMOGRAFIA-COMPUTADORIZADA_ATT.pdf#page=13",
+      "uso": "Extrair obrigações de pré-instalação, responsabilidades, entrega, aceitação, garantia e treinamento; não assumir que edital comprova execução.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-135",
+      "categoria": "08 — Compras públicas e evidências contratuais",
+      "tipo": "Edital / contrato / guia oficial",
+      "prioridade": "P2",
+      "titulo": "Editais do Brasil — cópia indexada de edital de tomografia 0097/2026",
+      "url": "https://editaisdobrasil.com/edital/16886871000194-1-000242-2026/texto",
+      "uso": "Fonte secundária; confirmar documento original no PNCP.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-136",
+      "categoria": "08 — Compras públicas e evidências contratuais",
+      "tipo": "Edital / contrato / guia oficial",
+      "prioridade": "P1",
+      "titulo": "HU-UFGD — termo de referência de engenharia clínica",
+      "url": "https://www.gov.br/ebserh-intensifica-assistencia-a-distancia-como-estrategia-de-combate-a-covid-19/pt-br/hospitais-universitarios/regiao-centro-oeste/hu-ufgd/acesso-a-informacao/licitacoes-e-contratos/chamamentos-publicos/2021/termo-de-referencia-sei.pdf#page=4",
+      "uso": "Extrair obrigações de pré-instalação, responsabilidades, entrega, aceitação, garantia e treinamento; não assumir que edital comprova execução.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-137",
+      "categoria": "08 — Compras públicas e evidências contratuais",
+      "tipo": "Edital / contrato / guia oficial",
+      "prioridade": "P1",
+      "titulo": "TCU — processo com evidências de instalação de raio-X",
+      "url": "https://pesquisa.apps.tcu.gov.br/documento/acordao-completo/PMI/%2520/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc%252C%2520COPIACOLEGIADO%2520desc/9",
+      "uso": "Extrair obrigações de pré-instalação, responsabilidades, entrega, aceitação, garantia e treinamento; não assumir que edital comprova execução.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-138",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Methods for medical device and equipment procurement and prioritization within LMICs — systematic review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5563028/",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-139",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Purchasing high-cost medical devices and equipment in hospitals — systematic review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9438058/",
+      "uso": "Inclui planejamento de infraestrutura elétrica, hidráulica e telecomunicações.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-140",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Avoid equipment graveyards — avaliação de dispositivos neonatais",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37968578/",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-141",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Medical equipment donation in low-resource settings — review",
+      "url": "https://gh.bmj.com/content/4/5/e001785",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-142",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Availability and functionality of medical equipment — Amhara, Ethiopia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11748297/",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-143",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Decision process model to health technology incorporation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21096535/",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-144",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "PP498 Decision Support Tool — hospital público no Brasil",
+      "url": "https://www.cambridge.org/core/journals/international-journal-of-technology-assessment-in-health-care/article/pp498-decision-support-tool-for-investments-in-health-technology-replacement-experience-of-a-public-teaching-hospital-in-brazil/F3B7502D308C35472B126C10ADE1A5C5",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-145",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Assessment of operational status — public hospitals in Amhara",
+      "url": "https://link.springer.com/article/10.1007/s44250-025-00312-9",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-146",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Baseline assessment of biomedical equipment in Rwanda",
+      "url": "https://dspace.ughe.org/entities/publication/0c7f8506-59b1-44e2-ab90-937828167051",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-147",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Access to Medical Devices in Low-Income Countries — NAM",
+      "url": "https://nam.edu/perspectives/access-to-medical-devices-in-low-income-countries-addressing-sustainability-challenges-in-medical-device-donations/",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-148",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Evolving Use of Health Technology Assessment in Medical Device Procurement — global systematic review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1098301523030206",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-149",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Improving Hospital Based Medical Procurement Decisions with HTA and MCDA",
+      "url": "https://journals.sagepub.com/doi/10.1177/00469580211022911",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-150",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Hospital-based HTA in Latin America and the Caribbean — scoping review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11726125/",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-151",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Decision-making model for medical equipment replacement",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10795183/",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-152",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Decision-making with multiple criteria in the selection of ultrasonic scanning system in Brazil",
+      "url": "https://www.ijahp.org/index.php/IJAHP/article/view/70",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-153",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Vendor evaluation platform for acquisition of medical equipment — MCDA",
+      "url": "https://www.nature.com/articles/s41598-023-38902-3",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-154",
+      "categoria": "09 — Literatura científica de domínio",
+      "tipo": "Artigo científico / revisão",
+      "prioridade": "P0",
+      "titulo": "Reengineering biomedical-equipment procurement through integrated MIS",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11204176/",
+      "uso": "Usar estudos para hipóteses, desenho de validação e variáveis; resultados dependem da população e do período do estudo.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-155",
+      "categoria": "10 — IA documental, regras, BIM e avaliação",
+      "tipo": "Pesquisa / ferramenta técnica",
+      "prioridade": "P1",
+      "titulo": "DocLayNet — dataset de layout",
+      "url": "https://arxiv.org/abs/2206.01062",
+      "uso": "Selecionar pipelines candidatos, medir extração e desenvolver regras determinísticas. Validar licenças e não usar dados de treinamento sem autorização.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-156",
+      "categoria": "10 — IA documental, regras, BIM e avaliação",
+      "tipo": "Pesquisa / ferramenta técnica",
+      "prioridade": "P1",
+      "titulo": "PubLayNet — dataset de layout",
+      "url": "https://arxiv.org/abs/1908.07836",
+      "uso": "Selecionar pipelines candidatos, medir extração e desenvolver regras determinísticas. Validar licenças e não usar dados de treinamento sem autorização.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-157",
+      "categoria": "10 — IA documental, regras, BIM e avaliação",
+      "tipo": "Pesquisa / ferramenta técnica",
+      "prioridade": "P1",
+      "titulo": "PubTables-1M — dataset de tabelas",
+      "url": "https://www.microsoft.com/en-us/research/publication/pubtables-1m/",
+      "uso": "Selecionar pipelines candidatos, medir extração e desenvolver regras determinísticas. Validar licenças e não usar dados de treinamento sem autorização.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-158",
+      "categoria": "10 — IA documental, regras, BIM e avaliação",
+      "tipo": "Pesquisa / ferramenta técnica",
+      "prioridade": "P1",
+      "titulo": "Microsoft — Table Transformer",
+      "url": "https://github.com/microsoft/table-transformer",
+      "uso": "Selecionar pipelines candidatos, medir extração e desenvolver regras determinísticas. Validar licenças e não usar dados de treinamento sem autorização.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-159",
+      "categoria": "10 — IA documental, regras, BIM e avaliação",
+      "tipo": "Pesquisa / ferramenta técnica",
+      "prioridade": "P1",
+      "titulo": "DFKI — Hybrid Approach for Document Layout Analysis",
+      "url": "https://www.dfki.de/en/web/research/projects-and-publications/publication/14965",
+      "uso": "Selecionar pipelines candidatos, medir extração e desenvolver regras determinísticas. Validar licenças e não usar dados de treinamento sem autorização.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-160",
+      "categoria": "10 — IA documental, regras, BIM e avaliação",
+      "tipo": "Pesquisa / ferramenta técnica",
+      "prioridade": "P1",
+      "titulo": "Systematic review of interpreting building code regulations",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/09613218.2026.2637965",
+      "uso": "Selecionar pipelines candidatos, medir extração e desenvolver regras determinísticas. Validar licenças e não usar dados de treinamento sem autorização.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-161",
+      "categoria": "10 — IA documental, regras, BIM e avaliação",
+      "tipo": "Pesquisa / ferramenta técnica",
+      "prioridade": "P1",
+      "titulo": "Automated compliance checking across the building lifecycle",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0926580526001007",
+      "uso": "Selecionar pipelines candidatos, medir extração e desenvolver regras determinísticas. Validar licenças e não usar dados de treinamento sem autorização.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-162",
+      "categoria": "10 — IA documental, regras, BIM e avaliação",
+      "tipo": "Pesquisa / ferramenta técnica",
+      "prioridade": "P1",
+      "titulo": "BIM-based framework for automated building code extraction",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1474034626004271",
+      "uso": "Selecionar pipelines candidatos, medir extração e desenvolver regras determinísticas. Validar licenças e não usar dados de treinamento sem autorização.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-163",
+      "categoria": "10 — IA documental, regras, BIM e avaliação",
+      "tipo": "Pesquisa / ferramenta técnica",
+      "prioridade": "P1",
+      "titulo": "Integrating semantic NLP and logic reasoning for automated code checking",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0926580516301819",
+      "uso": "Selecionar pipelines candidatos, medir extração e desenvolver regras determinísticas. Validar licenças e não usar dados de treinamento sem autorização.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-164",
+      "categoria": "10 — IA documental, regras, BIM e avaliação",
+      "tipo": "Pesquisa / ferramenta técnica",
+      "prioridade": "P1",
+      "titulo": "NIST AI 600-1 — Generative AI Profile",
+      "url": "https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf#page=5",
+      "uso": "Selecionar pipelines candidatos, medir extração e desenvolver regras determinísticas. Validar licenças e não usar dados de treinamento sem autorização.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-165",
+      "categoria": "10 — IA documental, regras, BIM e avaliação",
+      "tipo": "Pesquisa / ferramenta técnica",
+      "prioridade": "P1",
+      "titulo": "Docling — documentação",
+      "url": "https://docling-project.github.io/docling/",
+      "uso": "Selecionar pipelines candidatos, medir extração e desenvolver regras determinísticas. Validar licenças e não usar dados de treinamento sem autorização.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-166",
+      "categoria": "10 — IA documental, regras, BIM e avaliação",
+      "tipo": "Pesquisa / ferramenta técnica",
+      "prioridade": "P1",
+      "titulo": "Docling — exportação de tabelas",
+      "url": "https://docling-project.github.io/docling/_generated/examples/export_tables/",
+      "uso": "Selecionar pipelines candidatos, medir extração e desenvolver regras determinísticas. Validar licenças e não usar dados de treinamento sem autorização.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-167",
+      "categoria": "10 — IA documental, regras, BIM e avaliação",
+      "tipo": "Pesquisa / ferramenta técnica",
+      "prioridade": "P1",
+      "titulo": "PaddleOCR — PP-StructureV3",
+      "url": "https://www.paddleocr.ai/main/en/version3.x/algorithm/PP-StructureV3/PP-StructureV3.html",
+      "uso": "Selecionar pipelines candidatos, medir extração e desenvolver regras determinísticas. Validar licenças e não usar dados de treinamento sem autorização.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-168",
+      "categoria": "11 — Soluções adjacentes e anterioridade",
+      "tipo": "Mercado / benchmark",
+      "prioridade": "P0",
+      "titulo": "Attainia — catálogo de equipamentos",
+      "url": "https://attainia.com/medical-equipment-catalog/",
+      "uso": "Analisar sobreposição de funcionalidades em demonstrações; não afirmar que não existem equivalentes.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-169",
+      "categoria": "11 — Soluções adjacentes e anterioridade",
+      "tipo": "Mercado / benchmark",
+      "prioridade": "P0",
+      "titulo": "Attainia PROJECT — planejamento colaborativo",
+      "url": "https://attainia.com/healthcare-project-management-software/",
+      "uso": "Analisar sobreposição de funcionalidades em demonstrações; não afirmar que não existem equivalentes.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-170",
+      "categoria": "11 — Soluções adjacentes e anterioridade",
+      "tipo": "Mercado / benchmark",
+      "prioridade": "P0",
+      "titulo": "Attainia — plataforma e templates de ambientes",
+      "url": "https://attainia.com/",
+      "uso": "Analisar sobreposição de funcionalidades em demonstrações; não afirmar que não existem equivalentes.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-171",
+      "categoria": "11 — Soluções adjacentes e anterioridade",
+      "tipo": "Mercado / benchmark",
+      "prioridade": "P0",
+      "titulo": "GETS — Inova Unicamp: gerenciamento de equipamentos médico-hospitalares",
+      "url": "https://tecnologias.inova.unicamp.br/tecnologia/pc024_gets/",
+      "uso": "Benchmark nacional que abrange aquisição, contratos e manutenção; verificar integração e funcionalidades específicas.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-172",
+      "categoria": "11 — Soluções adjacentes e anterioridade",
+      "tipo": "Mercado / benchmark",
+      "prioridade": "P0",
+      "titulo": "Neovero — software de engenharia clínica e hospitalar",
+      "url": "https://www.neovero.com/engenharia-clinica-e-hospitalar/",
+      "uso": "Benchmark nacional de gestão do ciclo de vida; investigar cobertura de validação pré-compra por infraestrutura.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    },
+    {
+      "id": "IC-173",
+      "categoria": "11 — Soluções adjacentes e anterioridade",
+      "tipo": "Mercado / benchmark",
+      "prioridade": "P0",
+      "titulo": "GETS — descrição do CEB Unicamp",
+      "url": "https://www.ceb.unicamp.br/redes-estrategicas/gets-gerenciamento-de-tecnologia-para-saude/",
+      "uso": "Referência acadêmico-operacional para fluxo hospitalar e integração.",
+      "verificacao": "Localizado em pesquisa web; revisar documento integral, vigência e condições de acesso"
+    }
+  ]
+}

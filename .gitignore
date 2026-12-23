@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/
+backups/
+.env
+test-results/
+playwright-report/
+.env.*
+!.env.example
